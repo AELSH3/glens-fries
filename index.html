@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <title>Glen's Chip Wagon | Fresh Fries & Poutine in Kanata</title>
+    <meta
+      name="description"
+      content="Visit Glen's Chip Wagon in Kanata for fresh-cut fries, classic poutine, burgers, hot dogs, and friendly local service at 8181 Campeau Drive."
+    />
+    <meta
+      name="keywords"
+      content="Glen's Chip Wagon, Kanata fries, poutine Kanata, Ottawa food truck, chip wagon, fresh fries, Campeau Drive, Canadian food"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Glen's Chip Wagon | Fresh Fries & Poutine in Kanata" />
+    <meta
+      property="og:description"
+      content="Visit Glen's Chip Wagon in Kanata for fresh-cut fries, classic poutine, burgers, hot dogs, and friendly local service at 8181 Campeau Drive."
+    />
+    <meta property="og:locale" content="en_CA" />
+    <meta property="og:site_name" content="Glen's Chip Wagon" />
+
+    <!-- Fonts: Fredoka (headings) + Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍟</text></svg>"
+    />
+
+    <!-- Structured Data: LocalBusiness / FoodTruck -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FoodEstablishment",
+        "name": "Glen's Chip Wagon",
+        "alternateName": "Glen's Fries",
+        "description": "Classic Canadian chip wagon serving fresh-cut fries, poutine, hot dogs, burgers, and sausages in Kanata, Ontario.",
+        "url": "",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "8181 Campeau Drive",
+          "addressLocality": "Kanata",
+          "addressRegion": "ON",
+          "postalCode": "K2T 1B7",
+          "addressCountry": "CA"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 45.3297,
+          "longitude": -75.9178
+        },
+        "servesCuisine": ["Canadian", "Fast Food", "Poutine", "Fries"],
+        "priceRange": "$",
+        "paymentAccepted": "Cash",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.5",
+          "reviewCount": "460"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "10:30",
+            "closes": "18:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "10:30",
+            "closes": "17:00"
+          }
+        ],
+        "hasMenu": {
+          "@type": "Menu",
+          "hasMenuSection": [
+            {
+              "@type": "MenuSection",
+              "name": "Fries",
+              "hasMenuItem": [
+                { "@type": "MenuItem", "name": "Fresh-Cut Fries" },
+                { "@type": "MenuItem", "name": "Classic Poutine" }
+              ]
+            },
+            {
+              "@type": "MenuSection",
+              "name": "From the Grill",
+              "hasMenuItem": [
+                { "@type": "MenuItem", "name": "Hot Dog" },
+                { "@type": "MenuItem", "name": "Hamburger" },
+                { "@type": "MenuItem", "name": "Sausages" }
+              ]
+            }
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

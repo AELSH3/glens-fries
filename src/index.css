@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #1a3a6b;
+  --color-brand-blue-dark: #0f2647;
+  --color-brand-gold: #d4a933;
+  --color-brand-gold-light: #f0d060;
+  --color-brand-cream: #fdf8ef;
+  --color-brand-red: #c5342e;
+  --color-brand-red-light: #e84d47;
+
+  --font-heading: 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply font-body text-gray-800 bg-brand-cream antialiased;
+    margin: 0;
+  }
+
+  ::selection {
+    @apply bg-brand-gold/30;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-blue ring-2 ring-brand-gold/50;
+  }
+}
